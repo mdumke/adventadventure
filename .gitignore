@@ -10,3 +10,4 @@ tmp/
 
 *.drawio.bkp
 *.drawio.dtmp
+.claude/

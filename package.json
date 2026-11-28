@@ -11,8 +11,7 @@
   ],
   "scripts": {
     "start": "parcel --host=0.0.0.0",
-    "build": "parcel build --public-url /adventadventure",
-    "build-netlify": "parcel build",
+    "build": "parcel build",
     "lint": "eslint src/**/*.js"
   },
   "devDependencies": {
