@@ -5,6 +5,10 @@
   "private": true,
   "version": "0.5.0",
   "source": "src/index.html",
+  "browserslist": [
+    "defaults",
+    "ios_saf >= 15"
+  ],
   "scripts": {
     "start": "parcel --host=0.0.0.0",
     "build": "parcel build --public-url /adventadventure",
