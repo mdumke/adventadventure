@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `#unlock` in the URL opens every door, for testing
+- Tests for the door date lock (`npm test`)
+
+### Changed
+
+- Doors unlock in December 2026
+- Opened doors are saved per edition, and the 2025 entry is deleted
+- Every door id matches its label (doors 1 and 12 swapped ids)
+
+### Fixed
+
+- Doors opened in 2025 no longer appear open
+- Saved doors only reopen once their day has come
+- A saved door that no longer exists, or unreadable saved data, no longer stops the calendar from starting
+
 ## [1.0.0] - 2025-12-17
 
 ### Added

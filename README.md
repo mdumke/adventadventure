@@ -10,4 +10,10 @@ npm install
 
 # run the parcel dev server
 npm start
+
+# run the tests
+npm test
+
+# lint the code
+npm run lint
 ```
