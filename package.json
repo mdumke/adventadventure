@@ -3,6 +3,7 @@
   "description": "An advent calendar website",
   "author": "Matthias Dumke [matthias.dumke@proton.me]",
   "private": true,
+  "type": "module",
   "version": "0.5.0",
   "source": "src/index.html",
   "browserslist": [
@@ -12,7 +13,8 @@
   "scripts": {
     "start": "parcel --host=0.0.0.0",
     "build": "parcel build",
-    "lint": "eslint src"
+    "lint": "eslint src test",
+    "test": "node --test 'test/*.test.js'"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
