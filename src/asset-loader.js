@@ -1,4 +1,4 @@
-import { audioPlayer } from './audio-player'
+import { audioPlayer } from './audio-player.js'
 
 const ASSET_MAPPING_PATH = 'assets.json'
 const IMAGE_BASE_PATH = 'images'
@@ -97,7 +97,8 @@ class AssetLoader {
   }
 
   onProgress (loaded, total) {
-    const progress = total === 0 ? 0 : Math.floor((loaded / total) * 100)
+    // nothing to load counts as done
+    const progress = total === 0 ? 100 : Math.floor((loaded / total) * 100)
     this.progress = progress
     this.progressCallbacks.forEach(({ cb }) =>
       cb(this.loadingStage, progress, progress === 100)
@@ -115,17 +116,17 @@ class AssetLoader {
   async preloadPackageThumbnails () {
     this.loadingStage = STAGE_PACKAGE_THUMBNAILS
 
-    const imageFilenames = this._assetMapping.doors.map(
-      ({ packageId }) => this._assetMapping.packages[packageId]?.thumbnail
-    )
+    const { doors, packages } = this._assetMapping
+    const imageFilenames = doors
+      .map(({ packageId }) => packages[packageId]?.thumbnail)
+      .filter(Boolean)
 
-    await assetLoader.preloadImages(imageFilenames, (loaded, total) => {
-      const progress = total === 0 ? 0 : Math.floor((loaded / total) * 100)
-      this.progress = progress
-      this.progressCallbacks.forEach(({ cb }) =>
-        cb(this.loadingStage, progress, progress === 100)
-      )
-    })
+    // preloadImages never calls back for an empty list
+    if (imageFilenames.length === 0) return this.onProgress(0, 0)
+
+    await this.preloadImages(imageFilenames, (loaded, total) =>
+      this.onProgress(loaded, total)
+    )
   }
 
   async preloadImages (filenames, onProgress) {
