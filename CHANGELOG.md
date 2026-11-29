@@ -10,7 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - `#unlock` in the URL opens every door, for testing
-- Tests for the door date lock (`npm test`)
+- Tests for the door date lock and for loading the video thumbnails (`npm test`)
+- Doors without a video yet show ↻ "not there yet", and clicking one reloads the page
 
 ### Changed
 
@@ -18,8 +19,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Opened doors are saved per edition, and the 2025 entry is deleted
 - Every door id matches its label (doors 1 and 12 swapped ids)
 
+### Removed
+
+- The 2025 videos
+
 ### Fixed
 
+- One door without a video no longer blanks the thumbnails of every door
 - Doors opened in 2025 no longer appear open
 - Saved doors only reopen once their day has come
 - A saved door that no longer exists, or unreadable saved data, no longer stops the calendar from starting
