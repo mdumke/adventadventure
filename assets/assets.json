@@ -12,7 +12,7 @@
   ],
   "doors": [
     {
-      "id": "door-12",
+      "id": "door-01",
       "label": "1",
       "filename": "doors/door-1718-432.webp",
       "position": {
@@ -172,7 +172,7 @@
       "packageId": "joshua"
     },
     {
-      "id": "door-01",
+      "id": "door-12",
       "label": "12",
       "filename": "doors/door-200-86.webp",
       "position": {
