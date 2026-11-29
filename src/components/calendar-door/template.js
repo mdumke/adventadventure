@@ -14,6 +14,10 @@ template.innerHTML = `
       <div id="door-content" class="door-content">
         <div id="play-icon" class="play-icon hide" tabindex="0" role="button" aria-label="Play">
         </div>
+        <div id="reload" class="reload hide" tabindex="0" role="button" aria-label="not there yet, reload the page">
+          <span class="reload-icon" aria-hidden="true">↻</span>
+          <span class="reload-text">not there yet</span>
+        </div>
       </div>
     </div>
 

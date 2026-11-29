@@ -119,6 +119,34 @@ main {
   border-bottom: 9px solid transparent;
 }
 
+/* must come before .hide, which has the same specificity */
+.reload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: color 0.3s ease-out;
+
+  &:hover {
+    color: rgba(255, 255, 255, 0.95);
+  }
+
+  .reload-icon {
+    font-size: 32px;
+    line-height: 1;
+  }
+
+  .reload-text {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-align: center;
+  }
+}
+
 .hide {
   display: none;
 }

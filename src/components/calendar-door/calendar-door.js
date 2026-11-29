@@ -106,7 +106,10 @@ class CalendarDoor extends HTMLElement {
   }
 
   updatePackage () {
-    if (!this.hasPackage) return
+    if (!this.hasPackage) {
+      this.$doorContent.querySelector('#reload').classList.remove('hide')
+      return
+    }
 
     const imgSrc = this._packageConfig.thumbnail
     this.$doorContent.style.backgroundImage = `url('images/${imgSrc}')`
