@@ -13,11 +13,14 @@ import { allowOpen } from '../../utils.js'
  *
  * @fires show-player - Fired when the door content is clicked to display the player.
  * The event detail contains an object: { src: string } with the content source URL.
+ * A door without a package reloads the page instead.
  *
  * @part label-container - The container element for the door label.
  * @part door-content - The content area revealed when the door is opened.
  */
 class CalendarDoor extends HTMLElement {
+  _packageSet = false
+
   /**
    * @property {Object} config - Configuration object for the door, example:
    * {
@@ -27,7 +30,7 @@ class CalendarDoor extends HTMLElement {
    *   size: { width: 91, height: 131 },
    *   direction: 'right', // (optional, missing indicates left)
    *   filename: 'doors/door-01.png',
-   *   packageId: 'package-01'
+   *   packageId: 'package-01' // (optional, missing means no video yet)
    * }
    */
   static get observedAttributes () {
@@ -48,7 +51,7 @@ class CalendarDoor extends HTMLElement {
 
   /**
    * @property {Object} packageConfig - Configuration object for the package
-   * associated with this door. Example:
+   * associated with this door, or undefined if the door has none. Example:
    * {
    *   thumbnail: 'packages/record-01.webp',
    *   src: 'https://example.com/xyz',
@@ -56,14 +59,12 @@ class CalendarDoor extends HTMLElement {
    */
   set packageConfig (pkg) {
     this._packageConfig = pkg
+    this._packageSet = true
     this.updatePackage()
   }
 
-  get packageConfig () {
-    if (!this._packageConfig) {
-      throw new Error('[CalendarDoor] packageConfig object not set')
-    }
-    return this._packageConfig
+  get hasPackage () {
+    return Boolean(this._packageConfig)
   }
 
   constructor () {
@@ -105,7 +106,9 @@ class CalendarDoor extends HTMLElement {
   }
 
   updatePackage () {
-    const imgSrc = this.packageConfig.thumbnail
+    if (!this.hasPackage) return
+
+    const imgSrc = this._packageConfig.thumbnail
     this.$doorContent.style.backgroundImage = `url('images/${imgSrc}')`
     this.$doorContent.querySelector('#play-icon').classList.remove('hide')
   }
@@ -136,11 +139,16 @@ class CalendarDoor extends HTMLElement {
   }
 
   displayContent () {
+    // until packages are handed out, the door stays empty and does nothing
+    if (!this._packageSet) return
+    // the reload fetches the manifest again, which may have a video by now
+    if (!this.hasPackage) return location.reload()
+
     this.dispatchEvent(
       new CustomEvent('show-player', {
         bubbles: true,
         composed: true,
-        detail: { src: this.packageConfig.src }
+        detail: { src: this._packageConfig.src }
       })
     )
   }
