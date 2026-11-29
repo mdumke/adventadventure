@@ -22,8 +22,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "brushy"
+      }
     },
     {
       "id": "door-02",
@@ -36,8 +35,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "deniece"
+      }
     },
     {
       "id": "door-03",
@@ -50,8 +48,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "tempest"
+      }
     },
     {
       "id": "door-04",
@@ -65,8 +62,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "zafiros"
+      "direction": "right"
     },
     {
       "id": "door-05",
@@ -79,8 +75,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "paul"
+      }
     },
     {
       "id": "door-06",
@@ -94,8 +89,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "roots"
+      "direction": "right"
     },
     {
       "id": "door-07",
@@ -109,8 +103,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "slits"
+      "direction": "right"
     },
     {
       "id": "door-08",
@@ -124,8 +117,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "rydeen"
+      "direction": "right"
     },
     {
       "id": "door-09",
@@ -139,8 +131,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "erdogan"
+      "direction": "right"
     },
     {
       "id": "door-10",
@@ -153,8 +144,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "bjork"
+      }
     },
     {
       "id": "door-11",
@@ -168,8 +158,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "joshua"
+      "direction": "right"
     },
     {
       "id": "door-12",
@@ -182,8 +171,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "lehrer"
+      }
     },
     {
       "id": "door-13",
@@ -196,8 +184,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "jubilaires"
+      }
     },
     {
       "id": "door-14",
@@ -210,8 +197,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "noname"
+      }
     },
     {
       "id": "door-15",
@@ -225,8 +211,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "etta"
+      "direction": "right"
     },
     {
       "id": "door-16",
@@ -240,8 +225,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "modern"
+      "direction": "right"
     },
     {
       "id": "door-17",
@@ -255,8 +239,7 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
-      "packageId": "sister"
+      "direction": "right"
     },
     {
       "id": "door-18",
@@ -269,8 +252,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "tom"
+      }
     },
     {
       "id": "door-19",
@@ -283,8 +265,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "elvis"
+      }
     },
     {
       "id": "door-20",
@@ -297,8 +278,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "chemistry"
+      }
     },
     {
       "id": "door-21",
@@ -311,8 +291,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "ambitious"
+      }
     },
     {
       "id": "door-22",
@@ -325,8 +304,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "hermeto"
+      }
     },
     {
       "id": "door-23",
@@ -339,8 +317,7 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "dalla"
+      }
     },
     {
       "id": "door-24",
@@ -353,116 +330,10 @@
       "size": {
         "width": 100,
         "height": 125
-      },
-      "packageId": "stevie"
+      }
     }
   ],
-  "packages": {
-    "brushy": {
-      "thumbnail": "packages/brushy.webp",
-      "src": "https://www.youtube-nocookie.com/embed/E8H-67ILaqc?si=mfJU1ep32Vl4rkJc"
-    },
-    "zafiros": {
-      "thumbnail": "packages/zafiros.webp",
-      "src": "https://www.youtube-nocookie.com/embed/wFCG2TIEAjY?si=Jy5M3lL8-GAvA5Cu"
-    },
-    "jubilaires": {
-      "thumbnail": "packages/jubilaires.webp",
-      "src": "https://www.youtube-nocookie.com/embed/Xij0RcW6FTA?si=YAJH3iWpvpSpPbxv"
-    },
-    "hermeto": {
-      "thumbnail": "packages/hermeto.webp",
-      "src": "https://www.youtube-nocookie.com/embed/lZbfNtDCHdM?si=4GgT4YTJyb_gv4hI"
-    },
-    "slits": {
-      "thumbnail": "packages/slits.webp",
-      "src": "https://www.youtube-nocookie.com/embed/SqiFYcKEhxs?si=oMENwGGwQNR0yEd3"
-    },
-    "tempest": {
-      "thumbnail": "packages/tempest.webp",
-      "src": "https://www.youtube-nocookie.com/embed/aTDOFaAcEyc?si=0mY70JjhQnrrckW4"
-    },
-    "noname": {
-      "thumbnail": "packages/noname.webp",
-      "src": "https://www.youtube-nocookie.com/embed/K58JYXhb4YA?si=HQFMptE588M0K-HO"
-    },
-    "roots": {
-      "thumbnail": "packages/roots.webp",
-      "src": "https://www.youtube-nocookie.com/embed/NDWgtB_MD24?si=hnErFdJaXKVDVcQv"
-    },
-    "chemistry": {
-      "thumbnail": "packages/chemistry.webp",
-      "src": "https://www.youtube-nocookie.com/embed/4knC--bW79A?si=dkeaGGzQ1zBx1AXa"
-    },
-    "tom": {
-      "thumbnail": "packages/tom.webp",
-      "src": "https://www.youtube-nocookie.com/embed/EznGGYQ-Tv8?si=EijN8aF4lkRR5-sB"
-    },
-    "stevie": {
-      "thumbnail": "packages/stevie.webp",
-      "src": "https://www.youtube-nocookie.com/embed/lBSx9UhkL9Y?si=ypuYEOmQMGe4sALK"
-    },
-    "elvis": {
-      "thumbnail": "packages/elvis.webp",
-      "src": "https://www.youtube-nocookie.com/embed/yis1oa6Cri4?si=PjNG4BzWJKasLKVx"
-    },
-    "bjork": {
-      "thumbnail": "packages/bjork.webp",
-      "src": "https://www.youtube-nocookie.com/embed/V-58I81gySE?si=AH0qgjg6XNtHB8qk"
-    },
-    "modern": {
-      "thumbnail": "packages/modern.webp",
-      "src": "https://www.youtube-nocookie.com/embed/blJldvAPwpQ?si=QSvGxE9h0BCuCrpg"
-    },
-    "ambitious": {
-      "thumbnail": "packages/ambitious.webp",
-      "src": "https://www.youtube-nocookie.com/embed/DUQk-EBoFjY?si=R6GFSVj-QnJj_emv"
-    },
-    "paul": {
-      "thumbnail": "packages/paul.webp",
-      "src": "https://www.youtube-nocookie.com/embed/GWiVMy6joAY?si=5HcX_Y-r--u_BWVo"
-    },
-    "erdogan": {
-      "thumbnail": "packages/erdogan.webp",
-      "src": "https://www.youtube-nocookie.com/embed/L4vb7UT4_4c?si=uw93ZiaYKLQmyR2V"
-    },
-    "deniece": {
-      "thumbnail": "packages/deniece.webp",
-      "src": "https://www.youtube-nocookie.com/embed/EEmS1isaAcg?si=QSMq1s1-IVEWVKnP"
-    },
-    "burnside": {
-      "thumbnail": "packages/burnside.webp",
-      "src": "https://www.youtube.com/embed/K_DOnKJ232M?si=txQ3OCdU1lPRJgvm"
-    },
-    "cem": {
-      "thumbnail": "packages/cem.webp",
-      "src": "https://www.youtube-nocookie.com/embed/VBDoZ2S1HiU?si=7_7VkD-FTjmLKZ2c"
-    },
-    "rydeen": {
-      "thumbnail": "packages/rydeen.webp",
-      "src": "https://www.youtube-nocookie.com/embed/7AgU60iIUfc?si=hxUivRGbzd8tHm4X"
-    },
-    "sister": {
-      "thumbnail": "packages/sister.webp",
-      "src": "https://www.youtube-nocookie.com/embed/Y9a49oFalZE?si=J5304a9QBfegsFFS"
-    },
-    "etta": {
-      "thumbnail": "packages/etta.webp",
-      "src": "https://www.youtube-nocookie.com/embed/rxGNZnnwyCg?si=LoFhocHqzXHkjCXZ"
-    },
-    "lehrer": {
-      "thumbnail": "packages/lehrer.webp",
-      "src": "https://www.youtube-nocookie.com/embed/JPrAuF2f_oI?si=ZRzOUTl92znSQ3Rm"
-    },
-    "joshua": {
-      "thumbnail": "packages/joshua.webp",
-      "src": "https://www.youtube-nocookie.com/embed/PS9Bc_GQBEs?si=0IEGlI25MsMwEwGw"
-    },
-    "dalla": {
-      "thumbnail": "packages/dalla.webp",
-      "src": "https://www.youtube-nocookie.com/embed/kFfhBX7ET-4?si=OGOZLQmvcSEGuSxX"
-    }
-  },
+  "packages": {},
   "audio": [
     {
       "name": "door",
