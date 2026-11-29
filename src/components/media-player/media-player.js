@@ -34,9 +34,11 @@ class MediaPlayer extends HTMLElement {
 
   displayImage (event) {
     const { src } = event.detail
+    // captions start off: a cc_lang_pref without cc_load_policy=1 means
+    // "not by default" (documented), cc_load_policy=0 isn't documented
     this.$overlay.innerHTML = `
     <iframe
-      src="${src}&autoplay=1&rel=0"
+      src="${src}&autoplay=1&rel=0&cc_lang_pref=en&cc_load_policy=0"
       frameborder="0"
       allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"
       referrerpolicy="strict-origin-when-cross-origin"
