@@ -22,7 +22,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "louis"
     },
     {
       "id": "door-02",
@@ -35,7 +36,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "blaze"
     },
     {
       "id": "door-03",
@@ -48,7 +50,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "adriano"
     },
     {
       "id": "door-04",
@@ -62,7 +65,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "frazey"
     },
     {
       "id": "door-05",
@@ -75,7 +79,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "peki"
     },
     {
       "id": "door-06",
@@ -89,7 +94,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "wendy"
     },
     {
       "id": "door-07",
@@ -103,7 +109,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "umm"
     },
     {
       "id": "door-08",
@@ -117,7 +124,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "pharoah"
     },
     {
       "id": "door-09",
@@ -131,7 +139,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "asa-chang"
     },
     {
       "id": "door-10",
@@ -144,7 +153,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "erdogan"
     },
     {
       "id": "door-11",
@@ -158,7 +168,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "manu-chao"
     },
     {
       "id": "door-12",
@@ -171,7 +182,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "bikos-manna"
     },
     {
       "id": "door-13",
@@ -184,7 +196,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "gabriel"
     },
     {
       "id": "door-14",
@@ -333,7 +346,60 @@
       }
     }
   ],
-  "packages": {},
+  "packages": {
+    "louis": {
+      "thumbnail": "packages/louis.webp",
+      "src": "https://www.youtube-nocookie.com/embed/dAH4zGd_W1s?"
+    },
+    "blaze": {
+      "thumbnail": "packages/blaze.webp",
+      "src": "https://www.youtube-nocookie.com/embed/TDjPr9JpnuY?"
+    },
+    "adriano": {
+      "thumbnail": "packages/adriano.webp",
+      "src": "https://www.youtube-nocookie.com/embed/fU-wH8SrFro?"
+    },
+    "frazey": {
+      "thumbnail": "packages/frazey.webp",
+      "src": "https://www.youtube-nocookie.com/embed/LM3ntl6-KCI?"
+    },
+    "peki": {
+      "thumbnail": "packages/peki.webp",
+      "src": "https://www.youtube-nocookie.com/embed/G4KGGpLOPk8?"
+    },
+    "wendy": {
+      "thumbnail": "packages/wendy.webp",
+      "src": "https://www.youtube-nocookie.com/embed/F7pqO7YKBt0?"
+    },
+    "umm": {
+      "thumbnail": "packages/umm.webp",
+      "src": "https://www.youtube-nocookie.com/embed/94oOi7rS1XI?"
+    },
+    "pharoah": {
+      "thumbnail": "packages/pharoah.webp",
+      "src": "https://www.youtube-nocookie.com/embed/Y7EGQzn8e1k?"
+    },
+    "asa-chang": {
+      "thumbnail": "packages/asa-chang.webp",
+      "src": "https://www.youtube-nocookie.com/embed/sPrQ6HSQkAc?"
+    },
+    "erdogan": {
+      "thumbnail": "packages/erdogan.webp",
+      "src": "https://www.youtube-nocookie.com/embed/lQHpnLuvH9s?"
+    },
+    "manu-chao": {
+      "thumbnail": "packages/manu-chao.webp",
+      "src": "https://www.youtube-nocookie.com/embed/A0KCbZ7L17I?"
+    },
+    "bikos-manna": {
+      "thumbnail": "packages/bikos-manna.webp",
+      "src": "https://www.youtube-nocookie.com/embed/1U98h__sta4?"
+    },
+    "gabriel": {
+      "thumbnail": "packages/gabriel.webp",
+      "src": "https://www.youtube-nocookie.com/embed/ga5Bo4YdgH4?"
+    }
+  },
   "audio": [
     {
       "name": "door",
