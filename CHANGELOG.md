@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - The first 13 videos of 2026
+- The 2025 edition at `/2025/`, linked from the title screen
 - `#unlock` in the URL opens every door, for testing
 - Tests for the door date lock and for loading the video thumbnails (`npm test`)
 - Doors without a video yet show ↻ "not there yet", and clicking one reloads the page
