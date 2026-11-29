@@ -1,4 +1,4 @@
-# Advent 2025
+# Advent Adventure
 
 An advent calendar website.
 

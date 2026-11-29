@@ -5,17 +5,33 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.7.0] - unreleased
+## [Unreleased]
+
+## [1.0.0] - 2025-12-17
 
 ### Added
 
-- Title page with drawn images
+- Title page with drawn images and an image start button
+- Fill all 24 doors
 - Include animations
+- Doors unlock day by day in December
+- Pan the calendar by dragging, with clicks on doors told apart from drags
+- Kinetic scrolling with friction
+- Border around the calendar
+- Favicon
+- GitHub Pages deployment
 
 ### Changed
 
 - Use hand-drawn label images
 - Remove Speaker Test
+- Witch flies behind the snow
+- Quieter sound for locked doors
+- Swap two videos
+
+### Fixed
+
+- Vertical panning and scrolling on iOS
 
 ## [0.6.0] - 2025-11-28
 

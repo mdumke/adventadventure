@@ -1,5 +1,5 @@
 {
-  "name": "advent-2025",
+  "name": "advent-adventure",
   "description": "An advent calendar website",
   "author": "Matthias Dumke [matthias.dumke@proton.me]",
   "private": true,
@@ -12,7 +12,7 @@
   "scripts": {
     "start": "parcel --host=0.0.0.0",
     "build": "parcel build",
-    "lint": "eslint src/**/*.js"
+    "lint": "eslint src"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
