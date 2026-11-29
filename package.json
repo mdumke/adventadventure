@@ -24,7 +24,12 @@
     "parcel": "^2.14.0",
     "parcel-reporter-static-files-copy": "^1.5.3"
   },
-  "staticFiles": {
-    "staticPath": "assets"
-  }
+  "staticFiles": [
+    {
+      "staticPath": "assets"
+    },
+    {
+      "staticPath": "archive"
+    }
+  ]
 }
