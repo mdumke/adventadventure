@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- The first 13 videos of 2026
 - `#unlock` in the URL opens every door, for testing
 - Tests for the door date lock and for loading the video thumbnails (`npm test`)
 - Doors without a video yet show ↻ "not there yet", and clicking one reloads the page
@@ -18,13 +19,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Doors unlock in December 2026
 - Opened doors are saved per edition, and the 2025 entry is deleted
 - Every door id matches its label (doors 1 and 12 swapped ids)
+- Videos ask YouTube to start with captions off
+- `npm run build` no longer reads Parcel's cache, so a stale cache can't end up in a release
 
 ### Removed
 
 - The 2025 videos
+- GitHub Pages deployment
 
 ### Fixed
 
+- The build supports iOS Safari 15 and later, so the animations run on older iPhones
 - One door without a video no longer blanks the thumbnails of every door
 - Doors opened in 2025 no longer appear open
 - Saved doors only reopen once their day has come
