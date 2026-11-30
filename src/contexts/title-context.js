@@ -38,6 +38,10 @@ export class TitleContext {
   }
 
   onStartClick = () => {
+    // here and not in goToCalendar: that may run later from a timer,
+    // and Chrome's Back skips entries added without a user gesture
+    this.addCalendarEntry()
+
     assetLoader.calendarAssetsReady
       ? this.goToCalendar()
       : this.waitForPreload()
@@ -50,6 +54,17 @@ export class TitleContext {
 
     // give the bar a chance to render with width 0 first to enable transition
     setTimeout(this.updateProgressBar, 0)
+  }
+
+  // Back from the calendar returns to the title entry, see main.js
+  addCalendarEntry () {
+    const state = { screen: 'calendar' }
+
+    // a non-null state means the page was reloaded on a calendar or video
+    // entry: replace it, so one Back still reaches the title
+    history.state === null
+      ? history.pushState(state, '')
+      : history.replaceState(state, '')
   }
 
   goToCalendar = () => {

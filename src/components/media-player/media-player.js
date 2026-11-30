@@ -48,8 +48,15 @@ class MediaPlayer extends HTMLElement {
     this.classList.remove('hide')
   }
 
+  get isOpen () {
+    return !this.classList.contains('hide')
+  }
+
+  // called by a click, or without an event when Back closes the player;
+  // closing with × runs it twice (the click, then the popstate it causes)
   close = e => {
-    if (e.target.tagName === 'IMG') return
+    if (!this.isOpen) return
+    if (e?.target.tagName === 'IMG') return
 
     this.classList.add('hide')
     this.$overlay.innerHTML = ''

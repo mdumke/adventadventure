@@ -58,13 +58,24 @@ export class CalendarContext {
     ui.playSound('door')
   }
 
+  // Back closes the video (onPopState). This runs inside the door click,
+  // so the entry has the user gesture Chrome's Back requires.
   onShowPlayer = event => {
+    history.pushState({ screen: 'video' }, '')
     ui.stopAmbience()
     this.player.displayImage(event)
   }
 
   onPlayerClosed = () => {
+    // closed with × or a click beside the video: drop the video entry,
+    // or the next Back would do nothing visible
+    if (history.state?.screen === 'video') history.back()
     ui.playAmbience()
+  }
+
+  // close() ignores a player that's already closed
+  onPopState = event => {
+    if (event.state?.screen === 'calendar') this.player.close()
   }
 
   onAudioMute = async () => {
@@ -136,6 +147,7 @@ export class CalendarContext {
     document.addEventListener('visibilitychange', this.onVisibilityChange)
     document.addEventListener('keydown', this.onKeyDown)
     document.addEventListener('tick', this.onTick)
+    window.addEventListener('popstate', this.onPopState)
   }
 
   removeListeners () {
@@ -149,5 +161,6 @@ export class CalendarContext {
     document.removeEventListener('visibilitychange', this.onVisibilityChange)
     document.removeEventListener('keydown', this.onKeyDown)
     document.removeEventListener('tick', this.onTick)
+    window.removeEventListener('popstate', this.onPopState)
   }
 }
