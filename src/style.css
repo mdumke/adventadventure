@@ -107,19 +107,13 @@ body {
         pointer-events: none;
       }
 
-      .title-angel-bob {
-        align-self: self-start;
-        display: inline-block;
-        will-change: transform;
-        animation: angel-bob 2s linear infinite;
-      }
-
-      .title-angel {
-        display: inline-block;
-        transform-origin: center;
-        will-change: transform;
-        animation: angel-walk 6s linear infinite;
-        width: 80%;
+      /* sprite strip of 8 frames, 250 ms each, like the calendar's dog-tree;
+         jump-none makes the 8 steps land on 0%, 1/7, ..., 100%, one per frame */
+      .title-dog-tree {
+        width: 240px;
+        aspect-ratio: 480 / 354;
+        background: url('../assets/images/start-screen/dog-tree.webp') 0 0 / 800% 100% no-repeat;
+        animation: dog-tree-play 2s steps(8, jump-none) infinite;
       }
 
       .interaction-area {
@@ -212,38 +206,11 @@ fullscreen-toggle {
   }
 }
 
-@keyframes angel-walk {
-  0% {
-    transform: translateX(0) scaleX(1);
+@keyframes dog-tree-play {
+  from {
+    background-position: 0% 0;
   }
-  49.999% {
-    transform: translateX(120px) scaleX(1);
-  }
-  50% {
-    transform: translateX(120px) scaleX(-1);
-  }
-  99.999% {
-    transform: translateX(0) scaleX(-1);
-  }
-  100% {
-    transform: translateX(0) scaleX(1);
-  }
-}
-
-@keyframes angel-bob {
-  0% {
-    transform: translateY(0);
-  }
-  25% {
-    transform: translateY(-3px);
-  }
-  50% {
-    transform: translateY(0);
-  }
-  75% {
-    transform: translateY(3px);
-  }
-  100% {
-    transform: translateY(0);
+  to {
+    background-position: 100% 0;
   }
 }
