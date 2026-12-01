@@ -167,9 +167,9 @@
       "volume": 0.2
     },
     {
-      "name": "wind",
-      "filename": "wind-fade.mp3",
-      "volume": 0.4
+      "name": "fire",
+      "filename": "fire-fade.mp3",
+      "volume": 0.3
     },
     {
       "name": "click",

@@ -74,17 +74,19 @@ class UI {
   async playSound (name) {
     if (audioPlayer.isPaused) return
 
-    await audioPlayer.playSound(name, {
-      volume: assetLoader.audioInfo[name]?.volume || 1.0
-    })
+    await audioPlayer.playSound(name, { volume: this.volumeOf(name) })
   }
 
   playAmbience () {
-    audioPlayer.playAmbienceTrack('wind')
+    audioPlayer.playAmbienceTrack('fire', { volume: this.volumeOf('fire') })
+  }
+
+  volumeOf (name) {
+    return assetLoader.audioInfo[name]?.volume ?? 1.0
   }
 
   stopAmbience () {
-    audioPlayer.stopAmbienceTrack('wind')
+    audioPlayer.stopAmbienceTrack('fire')
   }
 
   updateProgressBar ($bar, progress, minValue = 2) {
