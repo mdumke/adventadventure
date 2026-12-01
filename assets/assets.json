@@ -109,7 +109,6 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right",
       "packageId": "stevie-talkbox"
     },
     {
@@ -511,6 +510,29 @@
     },
     {
       "filenames": [
+        "animations/portrait-a.webp"
+      ],
+      "position": {
+        "left": 259,
+        "top": 0
+      },
+      "size": {
+        "width": 434,
+        "height": 490
+      },
+      "sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "filenames": [
         "animations/piano-a.webp",
         "animations/piano-b.webp",
         "animations/piano-c.webp"
@@ -541,7 +563,7 @@
         "animations/skate-c.webp"
       ],
       "position": {
-        "left": 45,
+        "left": 20,
         "top": 982
       },
       "size": {
