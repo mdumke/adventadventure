@@ -613,12 +613,12 @@
         "animations/dog-tree-h.webp"
       ],
       "position": {
-        "left": 200,
-        "top": 600
+        "left": 500,
+        "top": 681
       },
       "size": {
-        "width": 1286,
-        "height": 653
+        "width": 915,
+        "height": 676
       },
       "sequence": [
         0,
