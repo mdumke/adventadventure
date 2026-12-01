@@ -564,6 +564,36 @@
         1,
         0
       ]
+    },
+    {
+      "filenames": [
+        "animations/dog-tree-a.webp",
+        "animations/dog-tree-b.webp",
+        "animations/dog-tree-c.webp",
+        "animations/dog-tree-d.webp",
+        "animations/dog-tree-e.webp",
+        "animations/dog-tree-f.webp",
+        "animations/dog-tree-g.webp",
+        "animations/dog-tree-h.webp"
+      ],
+      "position": {
+        "left": 200,
+        "top": 600
+      },
+      "size": {
+        "width": 1286,
+        "height": 653
+      },
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
     }
   ]
 }
