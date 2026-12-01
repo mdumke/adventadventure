@@ -210,7 +210,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "scott-heron"
     },
     {
       "id": "door-15",
@@ -224,7 +225,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "franco"
     },
     {
       "id": "door-16",
@@ -238,7 +240,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "sperm"
     },
     {
       "id": "door-17",
@@ -252,7 +255,8 @@
         "width": 100,
         "height": 125
       },
-      "direction": "right"
+      "direction": "right",
+      "packageId": "buscaglione"
     },
     {
       "id": "door-18",
@@ -265,7 +269,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "telegrafista"
     },
     {
       "id": "door-19",
@@ -278,7 +283,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "wally"
     },
     {
       "id": "door-20",
@@ -291,7 +297,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "messy"
     },
     {
       "id": "door-21",
@@ -304,7 +311,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "lucky-ali"
     },
     {
       "id": "door-22",
@@ -317,7 +325,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "burnside"
     },
     {
       "id": "door-23",
@@ -330,7 +339,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "penny"
     },
     {
       "id": "door-24",
@@ -343,7 +353,8 @@
       "size": {
         "width": 100,
         "height": 125
-      }
+      },
+      "packageId": "mr-wilson"
     }
   ],
   "packages": {
@@ -398,6 +409,66 @@
     "gabriel": {
       "thumbnail": "packages/gabriel.webp",
       "src": "https://www.youtube-nocookie.com/embed/ga5Bo4YdgH4?"
+    },
+    "scott-heron": {
+      "thumbnail": "packages/scott-heron.webp",
+      "src": "https://www.youtube-nocookie.com/embed/goh2x_G0ct4?"
+    },
+    "franco": {
+      "thumbnail": "packages/franco.webp",
+      "src": "https://www.youtube-nocookie.com/embed/O8y_Qo8szB8?"
+    },
+    "sperm": {
+      "thumbnail": "packages/sperm.webp",
+      "src": "https://www.youtube-nocookie.com/embed/bBDXL5o2BaA?"
+    },
+    "buscaglione": {
+      "thumbnail": "packages/buscaglione.webp",
+      "src": "https://www.youtube-nocookie.com/embed/C12Lno5SFW0?"
+    },
+    "telegrafista": {
+      "thumbnail": "packages/telegrafista.webp",
+      "src": "https://www.youtube-nocookie.com/embed/LYUVhNrkLi8?"
+    },
+    "wally": {
+      "thumbnail": "packages/wally.webp",
+      "src": "https://www.youtube-nocookie.com/embed/7is8PsR_xCY?"
+    },
+    "messy": {
+      "thumbnail": "packages/messy.webp",
+      "src": "https://www.youtube-nocookie.com/embed/P76LmYhgOL4?"
+    },
+    "lucky-ali": {
+      "thumbnail": "packages/lucky-ali.webp",
+      "src": "https://www.youtube-nocookie.com/embed/x6AX5Iy6dDM?"
+    },
+    "burnside": {
+      "thumbnail": "packages/burnside.webp",
+      "src": "https://www.youtube-nocookie.com/embed/K_DOnKJ232M?"
+    },
+    "penny": {
+      "thumbnail": "packages/penny.webp",
+      "src": "https://www.youtube-nocookie.com/embed/E8INvEUUEMw?"
+    },
+    "mr-wilson": {
+      "thumbnail": "packages/mr-wilson.webp",
+      "src": "https://www.youtube-nocookie.com/embed/BMlNTqeJoNQ?"
+    },
+    "stevie": {
+      "thumbnail": "packages/stevie.webp",
+      "src": "https://www.youtube-nocookie.com/embed/Wfr28bc_Ld0?"
+    },
+    "ustad": {
+      "thumbnail": "packages/ustad.webp",
+      "src": "https://www.youtube-nocookie.com/embed/UIPXHsUXVH0?"
+    },
+    "chassol": {
+      "thumbnail": "packages/chassol.webp",
+      "src": "https://www.youtube-nocookie.com/embed/06My73MgUDc?"
+    },
+    "goodman": {
+      "thumbnail": "packages/goodman.webp",
+      "src": "https://www.youtube-nocookie.com/embed/e4ztWNJYFrU?"
     }
   },
   "audio": [
