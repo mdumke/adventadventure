@@ -92,6 +92,23 @@ class PannableContainer extends HTMLElement {
     this._emitEvent('pan-update', { x: clampedX, y: clampedY })
   }
 
+  // Pans so the point (x, y) inside $el lands at (anchorX, anchorY) of the
+  // viewport, given as fractions of its width and height. Clamping still
+  // applies, so near the image's edges the point lands as close as it can.
+  focusOn ($el, x, y, { anchorX = 0.5, anchorY = 0.5 } = {}) {
+    // bounds may be stale if content just changed size
+    this._resize()
+
+    const { vw, vh } = this._getDimensions()
+    const elRect = $el.getBoundingClientRect()
+    const contentRect = this.$contentArea.getBoundingClientRect()
+
+    const contentX = elRect.left - contentRect.left + x
+    const contentY = elRect.top - contentRect.top + y
+
+    this.panTo(anchorX * vw - contentX, anchorY * vh - contentY)
+  }
+
   _onPointerDown = e => {
     if (!this._isLeftButtonEvent(e)) return
     if (this._isValidPointerEvent(e)) return

@@ -15,7 +15,8 @@ export class CalendarContext {
     this.player = ui.selectElement('#media-player')
     this.$panningContainer = ui.selectElement('#calendar-panner')
     this.$calendar = ui.selectElement('#calendar')
-    await this.setStartPosition(-1690, -200)
+    // couch dog, in background image pixels; anchorY < 0.5 puts it high
+    await this.setStartPosition(1791, 568, { anchorX: 0.5, anchorY: 0.3 })
     this.registerListeners()
     this.prepareContentPackages()
     this.startAnimationTimer()
@@ -129,9 +130,9 @@ export class CalendarContext {
     timer.run()
   }
 
-  async setStartPosition (x, y) {
+  async setStartPosition (x, y, anchors) {
     setTimeout(() => {
-      this.$panningContainer.panTo(x, y)
+      this.$panningContainer.focusOn(this.$calendar, x, y, anchors)
     }, 0)
   }
 
