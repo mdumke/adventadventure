@@ -24,6 +24,338 @@
         "height": 125
       },
       "packageId": "louis"
+    },
+    {
+      "id": "door-02",
+      "label": "2",
+      "filename": "doors/door-1312-1246-right.webp",
+      "position": {
+        "left": 1312,
+        "top": 1246
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "blaze"
+    },
+    {
+      "id": "door-03",
+      "label": "3",
+      "filename": "doors/door-1995-232.webp",
+      "position": {
+        "left": 1995,
+        "top": 232
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "adriano"
+    },
+    {
+      "id": "door-04",
+      "label": "4",
+      "filename": "doors/door-1573-162.webp",
+      "position": {
+        "left": 1573,
+        "top": 162
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "frazey"
+    },
+    {
+      "id": "door-05",
+      "label": "5",
+      "filename": "doors/door-141-214.webp",
+      "position": {
+        "left": 141,
+        "top": 214
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "peki"
+    },
+    {
+      "id": "door-06",
+      "label": "6",
+      "filename": "doors/door-676-214-right.webp",
+      "position": {
+        "left": 676,
+        "top": 214
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "wendy"
+    },
+    {
+      "id": "door-07",
+      "label": "7",
+      "filename": "doors/door-336-1254-right.webp",
+      "position": {
+        "left": 336,
+        "top": 1254
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "umm"
+    },
+    {
+      "id": "door-08",
+      "label": "8",
+      "filename": "doors/door-1198-1246.webp",
+      "position": {
+        "left": 1198,
+        "top": 1246
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "pharoah"
+    },
+    {
+      "id": "door-09",
+      "label": "9",
+      "filename": "doors/door-1665-811.webp",
+      "position": {
+        "left": 1665,
+        "top": 811
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "asa-chang"
+    },
+    {
+      "id": "door-10",
+      "label": "10",
+      "filename": "doors/door-1089-352.webp",
+      "position": {
+        "left": 1089,
+        "top": 352
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "erdogan"
+    },
+    {
+      "id": "door-11",
+      "label": "11",
+      "filename": "doors/door-1002-205-right.webp",
+      "position": {
+        "left": 1002,
+        "top": 205
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "manu-chao"
+    },
+    {
+      "id": "door-12",
+      "label": "12",
+      "filename": "doors/door-2517-976.webp",
+      "position": {
+        "left": 2517,
+        "top": 976
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "bikos-manna"
+    },
+    {
+      "id": "door-13",
+      "label": "13",
+      "filename": "doors/door-2513-319.webp",
+      "position": {
+        "left": 2513,
+        "top": 319
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "gabriel"
+    },
+    {
+      "id": "door-14",
+      "label": "14",
+      "filename": "doors/door-1777-811.webp",
+      "position": {
+        "left": 1777,
+        "top": 811
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "scott-heron"
+    },
+    {
+      "id": "door-15",
+      "label": "15",
+      "filename": "doors/door-2160-148-right.webp",
+      "position": {
+        "left": 2160,
+        "top": 148
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "franco"
+    },
+    {
+      "id": "door-16",
+      "label": "16",
+      "filename": "doors/door-2029-1234-right.webp",
+      "position": {
+        "left": 2029,
+        "top": 1234
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "sperm"
+    },
+    {
+      "id": "door-17",
+      "label": "17",
+      "filename": "doors/door-238-797.webp",
+      "position": {
+        "left": 238,
+        "top": 797
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "buscaglione"
+    },
+    {
+      "id": "door-18",
+      "label": "18",
+      "filename": "doors/door-2128-741.webp",
+      "position": {
+        "left": 2128,
+        "top": 741
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "telegrafista"
+    },
+    {
+      "id": "door-19",
+      "label": "19",
+      "filename": "doors/door-1585-1170.webp",
+      "position": {
+        "left": 1585,
+        "top": 1170
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "wally"
+    },
+    {
+      "id": "door-20",
+      "label": "20",
+      "filename": "doors/door-676-70-right.webp",
+      "position": {
+        "left": 676,
+        "top": 70
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "messy"
+    },
+    {
+      "id": "door-21",
+      "label": "21",
+      "filename": "doors/door-532-600.webp",
+      "position": {
+        "left": 532,
+        "top": 600
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "lucky-ali"
+    },
+    {
+      "id": "door-22",
+      "label": "22",
+      "filename": "doors/door-2451-1143.webp",
+      "position": {
+        "left": 2451,
+        "top": 1143
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "burnside"
+    },
+    {
+      "id": "door-23",
+      "label": "23",
+      "filename": "doors/door-1915-531-right.webp",
+      "position": {
+        "left": 1915,
+        "top": 531
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "direction": "right",
+      "packageId": "penny"
+    },
+    {
+      "id": "door-24",
+      "label": "24",
+      "filename": "doors/door-1305-66.webp",
+      "position": {
+        "left": 1305,
+        "top": 66
+      },
+      "size": {
+        "width": 100,
+        "height": 125
+      },
+      "packageId": "mr-wilson"
     }
   ],
   "packages": {
@@ -215,12 +547,12 @@
         "animations/skate-c.webp"
       ],
       "position": {
-        "left": 75,
-        "top": 850
+        "left": 45,
+        "top": 982
       },
       "size": {
-        "width": 318,
-        "height": 435
+        "width": 307,
+        "height": 419
       },
       "sequence": [
         2,
