@@ -594,6 +594,31 @@
         6,
         7
       ]
+    },
+    {
+      "filenames": [
+        "animations/couch-dog-a.webp",
+        "animations/couch-dog-b.webp",
+        "animations/couch-dog-c.webp"
+      ],
+      "position": {
+        "left": 1670,
+        "top": 507
+      },
+      "size": {
+        "width": 242,
+        "height": 122
+      },
+      "sequence": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2,
+        2
+      ]
     }
   ]
 }
