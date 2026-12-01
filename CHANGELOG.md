@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - On iPhone and iPad, a swipe from the screen edge pans the calendar instead of going back
 
+### Removed
+
+- Archive link for 2025 edition is removed until a proper design concept arrives
+
 ## [2.0.0] - 2026-11-30
 
 The 2026 edition.
