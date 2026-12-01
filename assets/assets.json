@@ -655,6 +655,36 @@
         2,
         2
       ]
+    },
+    {
+      "filenames": [
+        "animations/box-pop-a.webp",
+        "animations/box-pop-b.webp",
+        "animations/box-pop-c.webp",
+        "animations/box-pop-d.webp",
+        "animations/box-pop-e.webp",
+        "animations/box-pop-f.webp",
+        "animations/box-pop-g.webp",
+        "animations/box-pop-h.webp"
+      ],
+      "position": {
+        "left": 1900,
+        "top": 870
+      },
+      "size": {
+        "width": 263,
+        "height": 356
+      },
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
     }
   ]
 }
