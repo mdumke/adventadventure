@@ -47,6 +47,10 @@ class PannableContainer extends HTMLElement {
     // tap vs drag threshold (in pixels)
     this._dragThreshold = 6
 
+    // touches starting this close to the left or right edge (in pixels)
+    // can't start the browser's swipe back on iOS
+    this._edgeGuard = 20
+
     // pointer tracking
     this._activePointerId = null
 
@@ -336,6 +340,19 @@ class PannableContainer extends HTMLElement {
     }
   }
 
+  // On iOS a swipe from the left or right edge goes back or forward.
+  // Cancelling its touchstart keeps it a pan: the panner uses pointer events,
+  // which still arrive. It also cancels the tap's click, so a door tapped
+  // inside the strip doesn't open.
+  _onTouchStart = e => {
+    const width = window.innerWidth
+    const atEdge = [...e.changedTouches].some(
+      t => t.clientX < this._edgeGuard || t.clientX > width - this._edgeGuard
+    )
+
+    if (atEdge) e.preventDefault()
+  }
+
   _onClickCapture = e => {
     if (this._suppressNextClick) {
       e.stopImmediatePropagation()
@@ -356,11 +373,14 @@ class PannableContainer extends HTMLElement {
 
   _registerListeners () {
     this.$viewport.addEventListener('pointerdown', this._onPointerDown)
+    // not passive, so preventDefault() counts
+    this.$viewport.addEventListener('touchstart', this._onTouchStart, { passive: false })
     this.addEventListener('click', this._onClickCapture, true)
   }
 
   _removeListeners () {
     this.$viewport.removeEventListener('pointerdown', this._onPointerDown)
+    this.$viewport.removeEventListener('touchstart', this._onTouchStart)
     this.removeEventListener('click', this._onClickCapture, true)
     window.removeEventListener('pointermove', this._onPointerMove)
     window.removeEventListener('pointerup', this._onPointerUp)

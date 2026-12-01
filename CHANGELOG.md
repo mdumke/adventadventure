@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The browser's Back button closes an open video, and from the calendar returns to the title screen
 
+### Changed
+
+- On iPhone and iPad, a swipe from the screen edge pans the calendar instead of going back
+
 ## [2.0.0] - 2026-11-30
 
 The 2026 edition.
