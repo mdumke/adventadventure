@@ -207,6 +207,31 @@
         1,
         1
       ]
+    },
+    {
+      "filenames": [
+        "animations/skate-a.webp",
+        "animations/skate-b.webp",
+        "animations/skate-c.webp"
+      ],
+      "position": {
+        "left": 75,
+        "top": 850
+      },
+      "size": {
+        "width": 318,
+        "height": 435
+      },
+      "sequence": [
+        2,
+        2,
+        2,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
     }
   ]
 }
