@@ -85,16 +85,15 @@
     {
       "id": "door-06",
       "label": "6",
-      "filename": "doors/door-676-214-right.webp",
+      "filename": "doors/door-1394-456.webp",
       "position": {
-        "left": 676,
-        "top": 214
+        "left": 1394,
+        "top": 456
       },
       "size": {
         "width": 100,
         "height": 125
       },
-      "direction": "right",
       "packageId": "asa-chang"
     },
     {
