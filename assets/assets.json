@@ -553,6 +553,36 @@
   "animations": [
     {
       "filenames": [
+        "animations/fire-a.webp",
+        "animations/fire-b.webp",
+        "animations/fire-c.webp",
+        "animations/fire-d.webp",
+        "animations/fire-e.webp",
+        "animations/fire-f.webp",
+        "animations/fire-g.webp",
+        "animations/fire-h.webp"
+      ],
+      "position": {
+        "left": 216,
+        "top": 464
+      },
+      "size": {
+        "width": 454,
+        "height": 528
+      },
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "filenames": [
         "animations/piano-a.webp",
         "animations/piano-b.webp",
         "animations/piano-c.webp"
@@ -669,11 +699,11 @@
       ],
       "position": {
         "left": 1900,
-        "top": 870
+        "top": 820
       },
       "size": {
-        "width": 263,
-        "height": 356
+        "width": 315,
+        "height": 427
       },
       "sequence": [
         0,
