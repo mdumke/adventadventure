@@ -29,7 +29,6 @@ export class CalendarContext {
   async render () {
     await ui.renderCalendarAssets()
     ui.reopenDoors(this.openedDoors)
-    ui.startSnow(400)
     await audioPlayer.decodeBuffers()
     ui.playAmbience()
   }

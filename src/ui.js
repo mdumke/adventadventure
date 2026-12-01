@@ -15,26 +15,18 @@ class UI {
 
   async renderCalendarAssets () {
     const assets = assetLoader.assetMapping
-    const $snow = this.selectElement('#snow-overlay')
     const $calendar = ui.selectElement('#calendar')
-    await this.renderBackground($snow, $calendar, assets)
+    await this.renderBackground($calendar, assets)
     this.renderDoors($calendar, assets)
     this.renderAnimations($calendar, assets)
   }
 
-  async renderBackground ($snow, $calendar, { background }) {
+  async renderBackground ($calendar, { background }) {
     // ensure the image is loaded before applying to avoid flicker
     await assetLoader.refreshImage(background.filename)
-    $snow.setAttribute('width', background.width)
-    $snow.setAttribute('height', background.height)
     $calendar.style.backgroundImage = `url('images/${background.filename}')`
     $calendar.style.width = `${background.width}px`
     $calendar.style.height = `${background.height}px`
-  }
-
-  startSnow (flakeCount) {
-    const $snow = this.selectElement('#snow-overlay')
-    $snow.startSnow(flakeCount)
   }
 
   renderDoors ($calendar, { doors }) {
