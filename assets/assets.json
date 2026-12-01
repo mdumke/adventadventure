@@ -523,11 +523,11 @@
       ],
       "position": {
         "left": 856,
-        "top": 465
+        "top": 530
       },
       "size": {
-        "width": 526,
-        "height": 460
+        "width": 420,
+        "height": 368
       },
       "sequence": [
         0,
@@ -551,8 +551,8 @@
         "top": 982
       },
       "size": {
-        "width": 307,
-        "height": 419
+        "width": 245,
+        "height": 335
       },
       "sequence": [
         2,
@@ -561,8 +561,8 @@
         0,
         1,
         1,
-        1,
-        0
+        0,
+        2
       ]
     },
     {
