@@ -10,14 +10,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - The browser's Back button closes an open video, and from the calendar returns to the title screen
+- All 24 doors now have a video, so no door shows ↻ anymore
+- Animations: a piano, a skater, a dog on a couch, a dog in a tree, a popping box, a fireplace, and a portrait
+- A crackling fire as ambience sound
 
 ### Changed
 
+- New hand-drawn background with all 24 doors in new places
+- The calendar opens panned to a new starting spot
 - On iPhone and iPad, a swipe from the screen edge pans the calendar instead of going back
 
 ### Removed
 
 - Archive link for 2025 edition is removed until a proper design concept arrives
+- The 2025 animals (angel, cat, dog, pig, troll, witch), the falling snow, and the wind ambience
 
 ## [2.0.0] - 2026-11-30
 
