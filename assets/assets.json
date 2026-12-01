@@ -182,5 +182,31 @@
       "volume": 0.8
     }
   ],
-  "animations": []
+  "animations": [
+    {
+      "filenames": [
+        "animations/piano-a.webp",
+        "animations/piano-b.webp",
+        "animations/piano-c.webp"
+      ],
+      "position": {
+        "left": 856,
+        "top": 465
+      },
+      "size": {
+        "width": 526,
+        "height": 460
+      },
+      "sequence": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  ]
 }
