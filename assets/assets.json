@@ -490,6 +490,42 @@
     "garip": {
       "thumbnail": "packages/garip.webp",
       "src": "https://www.youtube-nocookie.com/embed/2GxvHqw2-vA?"
+    },
+    "alice-coltrane": {
+      "thumbnail": "packages/alice-coltrane.webp",
+      "src": "https://www.youtube-nocookie.com/embed/QUMuDWDVd20?"
+    },
+    "zillah": {
+      "thumbnail": "packages/zillah.webp",
+      "src": "https://www.youtube-nocookie.com/embed/lb5HSxRWvws?"
+    },
+    "the-system": {
+      "thumbnail": "packages/the-system.webp",
+      "src": "https://www.youtube-nocookie.com/embed/aC2sCOiCgf4?"
+    },
+    "billie-holiday": {
+      "thumbnail": "packages/billie-holiday.webp",
+      "src": "https://www.youtube-nocookie.com/embed/0MWRheQtvmA?"
+    },
+    "anita": {
+      "thumbnail": "packages/anita.webp",
+      "src": "https://www.youtube-nocookie.com/embed/2-hRuPp6U20?"
+    },
+    "stardust": {
+      "thumbnail": "packages/stardust.webp",
+      "src": "https://www.youtube-nocookie.com/embed/COrHHeoaNAo?"
+    },
+    "ata-cannai": {
+      "thumbnail": "packages/ata-cannai.webp",
+      "src": "https://www.youtube-nocookie.com/embed/JpBeZknb-Cg?"
+    },
+    "stromae": {
+      "thumbnail": "packages/stromae.webp",
+      "src": "https://www.youtube-nocookie.com/embed/S_xH7noaqTA?"
+    },
+    "alors-on-danse": {
+      "thumbnail": "packages/alors-on-danse.webp",
+      "src": "https://www.youtube-nocookie.com/embed/yXglp-lvBbI?"
     }
   },
   "audio": [
