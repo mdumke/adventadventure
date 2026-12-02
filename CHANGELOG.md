@@ -7,16 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-02
+
+The final video selection, new art, and the Back button.
+
 ### Added
 
 - The browser's Back button closes an open video, and from the calendar returns to the title screen
-- All 24 doors now have a video, so no door shows ↻ anymore
+- All 24 doors now have a video, so no door shows ↻ anymore, and the videos are the final selection
 - Animations: a piano, a skater, a dog on a couch, a dog in a tree, a popping box, a fireplace, a baking dog at a table, and a portrait
 - A crackling fire as ambience sound
 
 ### Changed
 
 - New hand-drawn background with all 24 doors in new places
+- The title screen shows an animated dog in a tree instead of the angel
 - The calendar opens panned to a new starting spot
 - On iPhone and iPad, a swipe from the screen edge pans the calendar instead of going back
 
