@@ -192,7 +192,7 @@
         "width": 100,
         "height": 125
       },
-      "packageId": "garip"
+      "packageId": "tammaro"
     },
     {
       "id": "door-14",
@@ -251,7 +251,7 @@
         "width": 100,
         "height": 125
       },
-      "packageId": "telegrafista"
+      "packageId": "germans"
     },
     {
       "id": "door-18",
@@ -452,6 +452,14 @@
     "sperm": {
       "thumbnail": "packages/sperm.webp",
       "src": "https://www.youtube-nocookie.com/embed/bBDXL5o2BaA?"
+    },
+    "tammaro": {
+      "thumbnail": "packages/tammaro.webp",
+      "src": "https://www.youtube-nocookie.com/embed/33RGuYlMqPY?"
+    },
+    "germans": {
+      "thumbnail": "packages/germans.webp",
+      "src": "https://www.youtube-nocookie.com/embed/ttkOmUKAeLg?"
     }
   },
   "audio": [
